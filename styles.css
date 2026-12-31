@@ -1,0 +1,8 @@
+button:focus-visible,
+a[ href ]:focus-visible,
+[role="button"]:focus-visible,
+input:focus-visible,
+label:focus-within {
+  outline: 3px solid #ffe6a8;
+  outline-offset: 4px;
+}
